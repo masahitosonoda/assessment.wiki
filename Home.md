@@ -12,4 +12,3 @@ Chrome でしか動作しません。
 ###### 診断結果
 [こちら](Results)
 
-![舞台 少年ヨルハver1.0](https://ameblo.jp/happy-beautiful-my-life/image-12235586218-13839342221.html)
